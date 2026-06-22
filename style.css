@@ -1,0 +1,55 @@
+:root {
+  --primary: #2563eb;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --bg: #f8fafc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: var(--bg);
+  padding: 20px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.btn-primary { background: var(--primary); }
+.btn-success { background: var(--success); }
+.btn-danger { background: var(--danger); }
+
+.input {
+  display: block;
+  padding: 10px;
+  margin: 10px 0;
+  width: 300px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.alert {
+  padding: 10px;
+  color: white;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.alert-success { background: var(--success); }
+.alert-danger { background: var(--danger); }
